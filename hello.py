@@ -1,6 +1,11 @@
+from datetime import date
+
+
+def print_todays_date():
+    print(date.today())
+
+
 print('Hello GitHub!')
 print('This is my first branch!')
 
-def say_goodbye():
-    print('Goodbye from my first branch!')
-say_goodbye()
+print_todays_date()
